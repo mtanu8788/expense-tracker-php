@@ -1,30 +1,62 @@
-# Expense Tracker (PHP + MySQL)
+# 💰 Expense Tracker
 
-A secure and responsive expense tracker built with PHP, MySQL, and PhpSpreadsheet. Features include:
+A secure and responsive web-based Expense Tracker developed using PHP and MySQL. It helps users manage their daily expenses, monitor spending habits, and visualize financial information.
 
-- User authentication
-- Add/edit/delete expenses
-- Export to Excel and PDF
-- Dashboard with Chart.js graphs
-- Clean UI with dark mode support
+## 🚀 Features
 
-## Setup Instructions
+- User Registration and Authentication
+- Add, Edit and Delete Expenses
+- Expense Management Dashboard
+- Export Expense Records to Excel and PDF
+- Interactive Dashboard Charts using Chart.js
+- Responsive and User-Friendly Interface
+- Dark Mode Support
 
-1. Clone this repo
-2. Place it inside your `htdocs` folder (XAMPP)
-3. Import `expense_db.sql` using phpMyAdmin
-4. Update `includes/db.php` with your local DB credentials
-5. Run `http://localhost/expense_tracker` in your browser
+## 🛠️ Technologies Used
 
-## Dependencies
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** PHP
+- **Database:** MySQL
+- **Charts:** Chart.js
+- **Excel Export:** PhpSpreadsheet
+- **Local Server:** XAMPP
 
-- PhpSpreadsheet (manual or via Composer)
-- Chart.js (for dashboard graphs)
+## ⚙️ Installation and Setup
 
-## Screenshots
+1. Clone this repository:
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+2. Move the project folder into the XAMPP `htdocs` directory.
+3. Start Apache and MySQL from XAMPP.
+4. Open phpMyAdmin.
+5. Create or import the database using `expense_db.sql`.
+6. Update the database credentials in `includes/db.php`.
+7. Install the required dependencies if they are not already included.
+8. Open your browser and visit:
 
-_Add screenshots here to showcase your UI and export features._
+   `http://localhost/expense_tracker`
 
-## Author
+## 📦 Dependencies
 
-**Tanuja** –   Computer Engineering student, passionate about backend development and UI/UX polish.
+- PhpSpreadsheet for Excel export.
+- Chart.js for dashboard visualizations.
+
+## 📸 Screenshots
+
+Add screenshots of:
+- Login and Registration
+- Expense Dashboard
+- Add Expense Form
+- Expense Charts
+- Excel/PDF Export
+
+## 🎯 Project Objective
+
+The objective of this project is to provide a simple and efficient platform for tracking personal expenses, managing financial records, and understanding spending patterns.
+
+## 👩‍💻 Author
+
+**Tanuja**
+
+Computer Engineering Student | PHP | MySQL | Web Development
